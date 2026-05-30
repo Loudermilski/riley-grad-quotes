@@ -65,12 +65,12 @@ export default function GradPage({ isRiley = false }: Props) {
             <span className="text-4xl">🎬</span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-bold font-serif mb-3">
+          <h1 className="text-5xl md:text-7xl font-bold font-serif mb-3 text-center w-full">
             <span className="bg-gradient-to-r from-yellow-300 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
               Congratulations
             </span>
           </h1>
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-white mb-4">
+          <h2 className="text-3xl md:text-5xl font-serif font-bold text-white mb-4 text-center w-full">
             Riley Loudermilk
           </h2>
 
