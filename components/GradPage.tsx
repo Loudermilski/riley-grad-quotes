@@ -80,7 +80,10 @@ export default function GradPage({ isRiley = false }: Props) {
 
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-yellow-500 to-transparent mx-auto mb-5" />
 
-          <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+          <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto leading-relaxed mb-2">
+            Abeka Christian Academy &nbsp;·&nbsp; Class of 2026
+          </p>
+          <p className="text-gray-500 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
             The credits are rolling on one great chapter — and the sequel looks even better.
             <br />
             <span className="text-yellow-400/80 italic">&ldquo;The stuff that dreams are made of.&rdquo;</span>
@@ -149,7 +152,7 @@ export default function GradPage({ isRiley = false }: Props) {
       </div>
 
       <div className="text-center py-4 text-gray-700 text-xs">
-        Made with 💛 for Riley · Class of 2025
+        Made with 💛 for Riley · Abeka Christian Academy · Class of 2026
       </div>
     </div>
   );
