@@ -40,7 +40,7 @@ export type Submission = {
 
 export type MovieEntry = {
   movie_title: string;
-  count: number;
+  mention_count: number;
   votes: number;
   total_score: number;
 };
