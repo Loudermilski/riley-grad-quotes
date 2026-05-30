@@ -47,12 +47,8 @@ export default function GradPage({ isRiley = false }: Props) {
       <div className="relative overflow-hidden">
         {/* Background decorations */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <FilmReelSVG className="absolute -left-8 top-8 w-40 h-40 opacity-10 animate-[spin_30s_linear_infinite]" />
-          <FilmReelSVG className="absolute right-4 top-4 w-28 h-28 opacity-10 animate-[spin_20s_linear_infinite_reverse]" />
-          <FilmReelSVG className="absolute left-1/4 -bottom-10 w-36 h-36 opacity-5 animate-[spin_25s_linear_infinite]" />
           <CameraIconSVG className="absolute right-8 bottom-4 w-48 h-32 opacity-10" />
           <CameraIconSVG className="absolute left-2 bottom-2 w-32 h-20 opacity-10 scale-x-[-1]" />
-          {/* Star burst */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-yellow-500/5 rounded-full blur-3xl" />
         </div>
 
@@ -134,10 +130,6 @@ export default function GradPage({ isRiley = false }: Props) {
           <div className="lg:col-span-1">
             <MovieSidebar refreshKey={refreshKey} />
 
-            {/* Decorative film reel */}
-            <div className="mt-6 flex justify-center">
-              <FilmReelSVG className="w-24 h-24 opacity-30 animate-[spin_15s_linear_infinite]" />
-            </div>
           </div>
         </div>
       </div>
